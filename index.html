@@ -1,220 +1,228 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Owais Elegance Jewellery</title>
 
 <style>
-
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
 }
 
 body{
-background:#111;
-color:white;
+  background:#111;
+  color:white;
 }
 
 header{
-background:linear-gradient(90deg,#ff4da6,#8e2de2);
-padding:70px 20px;
-text-align:center;
+  background:#111;
+  text-align:center;
+  padding:20px;
+  border-bottom:1px solid #ff4d9d;
 }
 
-header h1{
-font-size:50px;
-margin-bottom:15px;
-}
-
-header p{
-font-size:22px;
-margin-bottom:25px;
-}
-
-.btn{
-display:inline-block;
-padding:14px 30px;
-background:#25D366;
-color:white;
-text-decoration:none;
-border-radius:30px;
-font-size:18px;
-font-weight:bold;
-transition:.3s;
-}
-
-.btn:hover{
-background:#1ebc59;
-transform:scale(1.05);
+.logo{
+  font-size:30px;
+  color:#ff4d9d;
+  font-weight:bold;
 }
 
 nav{
-background:#222;
-padding:15px;
-text-align:center;
+  margin-top:15px;
 }
 
 nav a{
-color:white;
-text-decoration:none;
-margin:20px;
-font-size:18px;
+  color:white;
+  text-decoration:none;
+  margin:0 12px;
+}
+
+.hero{
+  max-width:1200px;
+  margin:auto;
+}
+
+.hero img{
+  width:100%;
+  display:block;
+}
+
+.hero-text{
+  text-align:center;
+  padding:25px 15px;
+}
+
+.hero-text h1{
+  font-size:38px;
+  color:#ff4d9d;
+}
+
+.hero-text p{
+  margin:12px 0 20px;
+  font-size:18px;
+}
+
+.btn{
+  display:inline-block;
+  background:#ff4d9d;
+  color:white;
+  padding:12px 22px;
+  border-radius:25px;
+  text-decoration:none;
+  font-weight:bold;
 }
 
 .products{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:25px;
-padding:50px;
+  max-width:1200px;
+  margin:auto;
+  padding:30px 15px;
+}
+
+.products h2{
+  text-align:center;
+  color:#ff4d9d;
+  margin-bottom:25px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
 }
 
 .card{
-background:#1e1e1e;
-padding:20px;
-border-radius:15px;
-text-align:center;
-transition:.3s;
-}
-
-.card:hover{
-transform:translateY(-10px);
-box-shadow:0 0 20px hotpink;
+  background:#1d1d1d;
+  border:1px solid #333;
+  border-radius:10px;
+  padding:10px;
+  text-align:center;
 }
 
 .card img{
-width:100%;
-height:200px;
-object-fit:cover;
-border-radius:10px;
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:8px;
 }
 
-.card h2{
-margin:15px 0;
+.card h3{
+  margin:10px 0;
 }
 
 .price{
-color:#00ff99;
-font-size:22px;
-font-weight:bold;
-margin-bottom:15px;
-}
-
-.order{
-background:#ff4da6;
-color:white;
-padding:12px 20px;
-border:none;
-border-radius:25px;
-cursor:pointer;
-font-size:16px;
-}
-
-.order:hover{
-background:#ff1493;
+  color:#ff4d9d;
+  font-weight:bold;
+  margin-bottom:10px;
 }
 
 footer{
-background:#000;
-text-align:center;
-padding:30px;
-margin-top:40px;
+  text-align:center;
+  padding:25px;
+  border-top:1px solid #ff4d9d;
+  margin-top:20px;
 }
 
-</style>
+@media(max-width:700px){
+  .grid{
+    grid-template-columns:repeat(2,1fr);
+  }
 
+  .logo{
+    font-size:24px;
+  }
+
+  .hero-text h1{
+    font-size:28px;
+  }
+
+  nav a{
+    margin:0 5px;
+    font-size:13px;
+  }
+
+  .card img{
+    height:170px;
+  }
+}
+</style>
 </head>
 
 <body>
 
 <header>
+  <div class="logo">💎 Owais Elegance Jewellery</div>
 
-<h1>💎 Owais Elegance Jewellery</h1>
-<img src="ChatGPT Image Aug 7, 2026, 08_40_04 AM (1).png" class="banner">
-<p>Latest Ladies Accessories at Affordable Prices</p>
-
-<a class="btn"
-href="https://wa.me/03162828012">
-Order on WhatsApp
-</a>
-
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<nav>
+<section id="home">
 
-<a href="#">Home</a>
+  <div class="hero">
+    <img src="ChatGPT Image Aug 7, 2026, 08_40_04 AM (1).png" alt="Owais Elegance Jewellery">
+  </div>
 
-<a href="#">Products</a>
+  <div class="hero-text">
+    <h1>Latest Ladies Accessories</h1>
+    <p>Beautiful Jewellery at Affordable Prices</p>
 
-<a href="#">About</a>
-
-<a href="#">Contact</a>
-
-</nav>
-
-<section class="products">
-
-<div class="card">
-
-<img src="IMG_9484 (2).jpeg">
-
-<h2>Hair Band</h2>
-
-<div class="price">Rs.350</div>
-
-<button class="order">Buy Now</button>
-
-</div>
-
-<div class="card">
-
-<img src="IMG_9484 (1).jpeg">
-
-<h2>Necklace</h2>
-
-<div class="price">Rs.1200</div>
-
-<button class="order">Buy Now</button>
-
-</div>
-
-<div class="card">
-
-<img src="IMG_9484 (3).jpeg">
-
-<h2>Bracelet</h2>
-
-<div class="price">Rs.500</div>
-
-<button class="order">Buy Now</button>
-
-</div>
-
-<div class="card">
-
-<img src="IMG_9484.jpeg">
-
-<h2>Earrings</h2>
-
-<div class="price">Rs.450</div>
-
-<button class="order">Buy Now</button>
-
-</div>
+    <a class="btn" href="https://wa.me/923162828012">
+      Order on WhatsApp
+    </a>
+  </div>
 
 </section>
 
-<footer>
+<section class="products" id="products">
 
-<h3>Owais Elegance Jewellery</h3>
+<h2>Our Collection</h2>
 
-<p>WhatsApp: +92 3162828012</p>
+<div class="grid">
 
-<p>© 2026 All Rights Reserved</p>
+<div class="card">
+<img src="IMG_9484 (1).jpeg" alt="Hair Band">
+<h3>Hair Band</h3>
+<div class="price">Rs.350</div>
+<a class="btn" href="https://wa.me/923162828012">Buy Now</a>
+</div>
 
+<div class="card">
+<img src="IMG_9484.jpeg" alt="Necklace">
+<h3>Necklace</h3>
+<div class="price">Rs.1200</div>
+<a class="btn" href="https://wa.me/923162828012">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="IMG_9484 (2).jpeg" alt="Bracelet">
+<h3>Bracelet</h3>
+<div class="price">Rs.500</div>
+<a class="btn" href="https://wa.me/923162828012">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="IMG_9484 (3).jpeg" alt="Earrings">
+<h3>Earrings</h3>
+<div class="price">Rs.450</div>
+<a class="btn" href="https://wa.me/923162828012">Buy Now</a>
+</div>
+
+</div>
+</section>
+
+<footer id="contact">
+  <h3>Owais Elegance Jewellery</h3>
+  <p>WhatsApp: +92 316 2828012</p>
+  <p>Karachi, Pakistan</p>
+  <p>© 2026 Owais Elegance Jewellery</p>
 </footer>
+
 </body>
 </html>
